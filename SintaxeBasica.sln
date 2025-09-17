@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SintaxeBasica", "SintaxeBasica\SintaxeBasica.csproj", "{EF3905E1-D0D5-4ACD-840B-D81A855301D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF3905E1-D0D5-4ACD-840B-D81A855301D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF3905E1-D0D5-4ACD-840B-D81A855301D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF3905E1-D0D5-4ACD-840B-D81A855301D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF3905E1-D0D5-4ACD-840B-D81A855301D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {762A922A-8783-41D3-8C4C-80FE4E8EAF61}
+	EndGlobalSection
+EndGlobal
